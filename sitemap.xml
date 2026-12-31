@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<!-- Replace YOUR-DOMAIN with your live domain before submitting to Google Search Console. -->
+<url><loc>https://YOUR-DOMAIN/index.html</loc></url>
+<url><loc>https://YOUR-DOMAIN/about.html</loc></url>
+<url><loc>https://YOUR-DOMAIN/services.html</loc></url>
+<url><loc>https://YOUR-DOMAIN/projects.html</loc></url>
+<url><loc>https://YOUR-DOMAIN/gallery.html</loc></url>
+<url><loc>https://YOUR-DOMAIN/designs.html</loc></url>
+<url><loc>https://YOUR-DOMAIN/process.html</loc></url>
+<url><loc>https://YOUR-DOMAIN/faq.html</loc></url>
+<url><loc>https://YOUR-DOMAIN/contact.html</loc></url>
+</urlset>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Update sitemap URL after connecting your final domain.
+Sitemap: https://YOUR-DOMAIN/sitemap.xml
